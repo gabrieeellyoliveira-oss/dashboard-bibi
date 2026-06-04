@@ -1875,19 +1875,19 @@ function ModalReuniao({reuniao, onFechar, onAtualizar, onDeletar}){
           ? <div style={{textAlign:"center",padding:"16px 0"}}><Loader2 size={20} style={{color:ACCENT,animation:"spin 0.7s linear infinite"}}/></div>
           : <div style={{display:"flex",flexDirection:"column",gap:8}}>
               <button onClick={()=>mudar("realizada")}
-                style={{width:"100%",padding:"12px",borderRadius:12,border:"none",cursor:"pointer",fontWeight:700,fontSize:14,display:"flex",alignItems:"center",justifyContent:"center",gap:8,
+                style={{width:"100%",padding:"12px",borderRadius:12,cursor:"pointer",fontWeight:700,fontSize:14,display:"flex",alignItems:"center",justifyContent:"center",gap:8,
                   backgroundColor:reuniao.status==="realizada"?"#14532d":"rgba(74,222,128,0.1)",
                   color:"#4ade80",border:reuniao.status==="realizada"?"1px solid #166534":"1px solid rgba(74,222,128,0.25)"}}>
                 <CheckCircle2 size={16}/> Compareceu ✓
               </button>
               <button onClick={()=>mudar("noshow")}
-                style={{width:"100%",padding:"12px",borderRadius:12,border:"none",cursor:"pointer",fontWeight:700,fontSize:14,display:"flex",alignItems:"center",justifyContent:"center",gap:8,
+                style={{width:"100%",padding:"12px",borderRadius:12,cursor:"pointer",fontWeight:700,fontSize:14,display:"flex",alignItems:"center",justifyContent:"center",gap:8,
                   backgroundColor:reuniao.status==="noshow"?"#3f1515":"rgba(248,113,113,0.1)",
                   color:"#f87171",border:reuniao.status==="noshow"?"1px solid #4c1d2a":"1px solid rgba(248,113,113,0.25)"}}>
                 <XCircle size={16}/> Não compareceu
               </button>
               <button onClick={()=>mudar("pessoal")}
-                style={{width:"100%",padding:"12px",borderRadius:12,border:"none",cursor:"pointer",fontWeight:700,fontSize:14,display:"flex",alignItems:"center",justifyContent:"center",gap:8,
+                style={{width:"100%",padding:"12px",borderRadius:12,cursor:"pointer",fontWeight:700,fontSize:14,display:"flex",alignItems:"center",justifyContent:"center",gap:8,
                   backgroundColor:reuniao.status==="pessoal"?"#451a00":"rgba(245,158,11,0.1)",
                   color:"#f59e0b",border:reuniao.status==="pessoal"?"1px solid #78350f":"1px solid rgba(245,158,11,0.25)"}}>
                 🗓️ Reunião Pessoal
